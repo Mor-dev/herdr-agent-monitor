@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -199,7 +200,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "smart_toy"
                 color: root.barIconColor
                 size: Theme.barIconSize(root.barThickness, -4)
@@ -220,7 +221,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "smart_toy"
                 color: root.barIconColor
                 size: Theme.barIconSize(root.barThickness, -4)
@@ -272,7 +273,7 @@ PluginComponent {
                             anchors.margins: Theme.spacingM
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 id: statusIconItem
                                 name: root.statusIcon(modelData.agent_status)
                                 color: root.statusColor(modelData.agent_status)
